@@ -212,4 +212,4 @@ app.delete('/api/licenses/:id', auth, async (req, res) => {
 
 app.listen(PORT, () => {
   console.log('TERMINATOR OTMZ API online na porta ' + PORT);
-});
+});"@supabase/supabase-js": "^2.121.0"
